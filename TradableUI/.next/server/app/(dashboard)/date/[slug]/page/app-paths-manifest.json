@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/date/[slug]/page": "app/(dashboard)/date/[slug]/page.js"
+}

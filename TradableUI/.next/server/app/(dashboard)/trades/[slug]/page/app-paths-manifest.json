@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/trades/[slug]/page": "app/(dashboard)/trades/[slug]/page.js"
+}

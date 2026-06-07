@@ -1,0 +1,20 @@
+{
+  "/(dashboard)/date/[slug]/page": "/date/[slug]",
+  "/(dashboard)/date/page": "/date",
+  "/(dashboard)/new-playbook/page": "/new-playbook",
+  "/(dashboard)/new-trademodel/page": "/new-trademodel",
+  "/(dashboard)/new/page": "/new",
+  "/(dashboard)/page": "/",
+  "/(dashboard)/playbook/[slug]/page": "/playbook/[slug]",
+  "/(dashboard)/playbook/page": "/playbook",
+  "/(dashboard)/playground/page": "/playground",
+  "/(dashboard)/report/page": "/report",
+  "/(dashboard)/setting/page": "/setting",
+  "/(dashboard)/test/page": "/test",
+  "/(dashboard)/trades/[slug]/page": "/trades/[slug]",
+  "/(dashboard)/trades/page": "/trades",
+  "/(public)/auth/page": "/auth",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico"
+}

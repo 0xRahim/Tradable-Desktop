@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/playbook/page": "app/(dashboard)/playbook/page.js"
+}

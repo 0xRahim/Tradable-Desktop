@@ -1,0 +1,20 @@
+{
+  "/(dashboard)/date/[slug]/page": "app/(dashboard)/date/[slug]/page.js",
+  "/(dashboard)/date/page": "app/(dashboard)/date/page.js",
+  "/(dashboard)/new-playbook/page": "app/(dashboard)/new-playbook/page.js",
+  "/(dashboard)/new-trademodel/page": "app/(dashboard)/new-trademodel/page.js",
+  "/(dashboard)/new/page": "app/(dashboard)/new/page.js",
+  "/(dashboard)/page": "app/(dashboard)/page.js",
+  "/(dashboard)/playbook/[slug]/page": "app/(dashboard)/playbook/[slug]/page.js",
+  "/(dashboard)/playbook/page": "app/(dashboard)/playbook/page.js",
+  "/(dashboard)/playground/page": "app/(dashboard)/playground/page.js",
+  "/(dashboard)/report/page": "app/(dashboard)/report/page.js",
+  "/(dashboard)/setting/page": "app/(dashboard)/setting/page.js",
+  "/(dashboard)/test/page": "app/(dashboard)/test/page.js",
+  "/(dashboard)/trades/[slug]/page": "app/(dashboard)/trades/[slug]/page.js",
+  "/(dashboard)/trades/page": "app/(dashboard)/trades/page.js",
+  "/(public)/auth/page": "app/(public)/auth/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js"
+}
